@@ -1,7 +1,5 @@
-## Hi there 👋
+## Olá 👋.
 
-<!--
-**vanessa12230/vanessa12230** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 ### 🐱 Sobre Mim
 
 * **Idade:** Tenho 15 anos.
